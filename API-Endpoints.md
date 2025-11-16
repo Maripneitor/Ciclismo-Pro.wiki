@@ -11,7 +11,7 @@ Nota: Esta dividido en Método - URL - Descripción (parámetros y respuesta)
 9. PUT - /api/admin/solicitudes/:id - (Protegido: Admin) Aprueba o rechaza una solicitud de Organizador.
 10. GET - /api/monitoreo/:id - (WebSocket) Endpoint para el monitoreo en vivo de una competencia.
 
-## Ejemplos de llamadas (falta).
+## Ejemplos de llamadas.
 * Servicio de Autenticación (authService.js):
 > import axios from 'axios'; <br>
 // Se define la URL base de la API <br>
