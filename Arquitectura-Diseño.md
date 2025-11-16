@@ -8,17 +8,35 @@ El sistema sigue una arquitectura de componentes desacoplada, como se detalla en
 * Servicio notificaciones
 * Pagos
 
-## Estructura de carpetas (falta poco).
+## Estructura de carpetas.
 Se utiliza una estructura de monorepo para gestionar las distintas partes del proyecto.
 
-/ciclismo-pro <br>
-|--/backend <br>
-|--/frontend-web <br>
-|--/frontend-app <br>
-|--/docs <br>
-
-Descripción de cada carpeta y archivos importantes.
-
+```
+/cismo-pro
+|-- /backend
+|   |-- /controllers  # (Manejan la lógica de las peticiones HTTP)
+|   |-- /models       # (Interactúan con la Base de Datos - PostgreSQL)
+|   |-- /routes       # (Definen los endpoints de la API, ej. /api/auth)
+|   |-- /middleware   # (Funciones de autenticación, ej. verificar JWT)
+|   |-- index.js      # (Punto de entrada principal del servidor Express)
+|   |-- package.json
+|
+|-- /frontend-web
+|   |-- /public       # (Archivos estáticos, como el favicon)
+|   |-- /src          # (El código fuente de tu aplicación React)
+|   |-- .gitignore     
+|   |-- eslint.config.js
+|   |-- index.html    # (Plantilla HTML principal)
+|   |-- package.json 
+|   |-- package-lock.json
+|   |-- vite.config.js # (Configuración de Vite)
+|
+|-- /docs
+|   |-- /diagramas    # (Aquí guardas tus diagramas UML)
+|
+|-- Base_de_datos.sql
+|-- README.md
+```
 ## Patrones de diseño.
 * **Backend:** Sigue el patrón Modelo-Vista-Controlador (MVC) para una clara separación de responsabilidades entre la lógica de negocio (Modelo), los endpoints de la API (Controlador) y la interacción con la base de datos.
 
