@@ -7,7 +7,7 @@ El proyecto es una aplicación móvil y web que permite a los administradores cr
 ## Estado del proyecto.
 En Fase de Implementación (MVP). El proyecto ha completado las fases de análisis, diseño y estimación, y se encuentra en la implementación de los módulos funcionales definidos en el cronograma.
 
-## Enlaces rápidos (falta).
+## Enlaces rápidos.
 Repositorio: https://github.com/Maripneitor/Ciclismo-Pro.git
 
 Documentación Postman: https://documenter.getpostman.com/view/5113976/2s7YYva2RC
